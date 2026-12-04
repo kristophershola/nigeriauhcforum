@@ -1,0 +1,230 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+:root {
+  /* Exact color tokens from https://feminist.framer.website/ */
+  --color-burgundy: #760533;
+  --color-burgundy-dark: #48001d;
+  --color-burgundy-deep: #691036;
+  --color-ink: #1d1707;
+  --color-cream: #fefaef;
+  --color-cream-warm: #fffaeb;
+  --color-cream-nav: #f4eedc;
+  --color-white: #ffffff;
+  --color-pink: #ffa5c8;
+  --color-pink-soft: #f5b7d2;
+  --color-pink-light: #ffbadb;
+  --color-peach: #ffb497;
+  --color-peach-soft: #f6b7a0;
+  --color-orange-soft: #fea268;
+  --color-orange: #ff852f;
+  --color-coral: #fd7a5c;
+  --color-yellow: #fff64a;
+  --color-lime: #c8f341;
+  --color-lime-soft: #d7ff85;
+  --color-forest: #1e5c46;
+  --color-purple-dark: #4e019d;
+  --color-purple: #c69ff4;
+  --color-lavender: #edb2ff;
+  --color-lavender-soft: #d2c4f5;
+  --color-sky: #c7e4f4;
+  --color-sky-dark: #98c5d4;
+  --color-muted: #757575;
+  --color-muted-dark: #3d3d3d;
+  --color-border: #e8e8e8;
+
+  /* Exact font stacks */
+  --font-recoleta-medium: "Recoleta Medium", Georgia, serif;
+  --font-recoleta-semibold: "Recoleta SemiBold", Georgia, serif;
+  --font-recoleta-regular: "Recoleta Regular", Georgia, serif;
+  --font-mona: "Mona Sans", "Mona Sans Variable", system-ui, -apple-system, sans-serif;
+  --font-mona-var: "Mona Sans Variable", "Mona Sans", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-mona);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  overflow-x: clip;
+}
+
+/* Exact Typography Presets matching Framer responsive breakpoints:
+   Desktop >= 1280px | Tablet 810px..1279.98px | Mobile <= 809.98px */
+
+.type-h1 {
+  font-family: var(--font-recoleta-medium);
+  font-weight: 500;
+  font-size: 72px;
+  line-height: 1.05;
+  letter-spacing: 0em;
+}
+
+.type-h2 {
+  font-family: var(--font-recoleta-medium);
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: 0em;
+}
+
+.type-h3 {
+  font-family: var(--font-recoleta-semibold);
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: 0em;
+}
+
+.type-h4 {
+  font-family: var(--font-recoleta-medium);
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.1;
+  letter-spacing: 0em;
+}
+
+.type-h5 {
+  font-family: var(--font-mona);
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+}
+
+.type-body {
+  font-family: var(--font-mona);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+}
+
+.type-eyebrow {
+  font-family: var(--font-mona);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.type-pill {
+  font-family: var(--font-mona-var);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.type-recoleta-label {
+  font-family: var(--font-recoleta-medium);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+}
+
+.type-recoleta-quote-sm {
+  font-family: var(--font-recoleta-semibold);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 1279.98px) {
+  .type-h1 {
+    font-size: 56px;
+  }
+  .type-h2 {
+    font-size: 36px;
+  }
+  .type-h3 {
+    font-size: 34px;
+  }
+  .type-h4 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .type-h1 {
+    font-size: 40px;
+  }
+  .type-h2 {
+    font-size: 30px;
+  }
+  .type-h3 {
+    font-size: 28px;
+  }
+  .type-h4 {
+    font-size: 22px;
+  }
+  .type-h5 {
+    font-size: 17px;
+  }
+  .type-body {
+    font-size: 16px;
+  }
+}
+
+/* Editorial first-line indent matching reference headings */
+.editorial-indent {
+  text-indent: 2.2em;
+}
+
+@media (max-width: 809.98px) {
+  .editorial-indent {
+    text-indent: 1.2em;
+  }
+}
+
+/* Dotted underline matching footer & card links */
+.dotted-underline {
+  text-decoration: none;
+  border-bottom: 2px dotted currentColor;
+  padding-bottom: 3px;
+}
+
+/* Infinite ticker animation at exact 130px/s equivalent speed */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 18s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Dotted divider matching Beyond the Program, Event Cards, Legal Pages */
+.dotted-divider {
+  border: 0;
+  border-top: 2px dotted rgba(29, 23, 7, 0.28);
+}
+
+.dotted-divider-light {
+  border: 0;
+  border-top: 2px dotted rgba(254, 250, 239, 0.3);
+}
