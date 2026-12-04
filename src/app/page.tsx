@@ -88,7 +88,7 @@ export default function HomePage() {
                 initial={{ opacity: 0, y: 28 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ ...SPRING_SNAPPY, delay: 0.1 }}
-                className="type-h1 text-uhc-sky-wash editorial-indent max-w-[820px]"
+                className="type-h1 text-uhc-white editorial-indent max-w-[820px]"
               >
                 We Empowering Women To Achieve And Thrive.
               </motion.h1>
@@ -99,7 +99,7 @@ export default function HomePage() {
                 transition={{ ...SPRING_SNAPPY, delay: 0.35 }}
                 className="mt-10 md:mt-12 md:ml-[240px] flex flex-col items-start gap-7"
               >
-                <h4 className="type-h4 text-uhc-canvas text-[24px] md:text-[28px] max-w-[260px] leading-[1.15]">
+                <h4 className="type-h4 text-uhc-buttercream text-[24px] md:text-[28px] max-w-[260px] leading-[1.15]">
                   get skills, jobs, and confidence.
                 </h4>
                 <CtaButton label="Start Your Journey" href="/programs" />
@@ -282,7 +282,7 @@ export default function HomePage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_ONCE}
               transition={SPRING_SNAPPY}
-              className="type-h2 text-uhc-sky-wash editorial-indent max-w-[540px]"
+              className="type-h2 text-uhc-white editorial-indent max-w-[540px]"
             >
               Programs Designed To Help Women Move Forward.
             </motion.h2>
@@ -450,7 +450,7 @@ export default function HomePage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_ONCE}
               transition={SPRING_SNAPPY}
-              className="type-h1 text-uhc-sky-wash editorial-indent text-[42px] md:text-[64px] leading-[1.05]"
+              className="type-h1 text-uhc-white editorial-indent text-[42px] md:text-[64px] leading-[1.05]"
             >
               Help Us Create More Opportunities For Women.
             </motion.h1>

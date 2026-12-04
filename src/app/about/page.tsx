@@ -147,7 +147,7 @@ export default function AboutPage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_ONCE}
               transition={SPRING_SNAPPY}
-              className="type-h3 text-uhc-sky-wash editorial-indent"
+              className="type-h3 text-uhc-white editorial-indent"
             >
               We Started With A Simple Goal: Give More Women Access To
               Opportunity.

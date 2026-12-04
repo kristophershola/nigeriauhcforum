@@ -98,7 +98,7 @@ export function TestimonialsSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={VIEWPORT_ONCE}
             transition={SPRING_SNAPPY}
-            className="type-h2 text-uhc-sky-wash editorial-indent max-w-[540px]"
+            className="type-h2 text-uhc-white editorial-indent max-w-[540px]"
           >
             What Women Say About Our Programs.
           </motion.h2>
