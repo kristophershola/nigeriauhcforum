@@ -14,8 +14,8 @@ interface PillItem {
 const PILL_ITEMS: PillItem[] = [
   {
     label: "SKILLS",
-    bg: "var(--uhc-amber)",
-    color: "var(--uhc-charcoal)",
+    bg: "var(--uhc-cerulean)",
+    color: "var(--uhc-canvas)",
     rounded: false,
     iconSvg: SVG_SHAPES.iconSkills,
   },

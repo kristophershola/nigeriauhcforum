@@ -71,12 +71,12 @@ export default function HomePage() {
     <div className="w-full overflow-x-clip">
       {/* 1. HERO SECTION */}
       <section className="relative w-full bg-uhc-deep-indigo text-uhc-canvas pt-[100px] md:pt-[118px] flex flex-col justify-between min-h-[760px] lg:min-h-[840px]">
-        {/* Rotating 4-petal amber flower (exact 20s linear infinite) */}
+        {/* Rotating 4-petal sunburst flower (exact 20s linear infinite) */}
         <motion.div
           animate={{ rotate: 360 }}
           transition={ROTATE_20S}
           aria-hidden="true"
-          className="hidden md:block absolute top-[96px] left-[44px] w-[72px] h-[72px] text-uhc-amber pointer-events-none [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
+          className="hidden md:block absolute top-[96px] left-[44px] w-[72px] h-[72px] text-uhc-sunburst pointer-events-none [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
           dangerouslySetInnerHTML={{ __html: SVG_SHAPES.flowerFourPetal }}
         />
 
@@ -137,7 +137,7 @@ export default function HomePage() {
       >
         <div className="max-w-[1280px] mx-auto px-6 md:px-10 mb-14 md:mb-16">
           <div className="mb-8">
-            <EyebrowTag label="OUR IMPACT" variant="amber" />
+            <EyebrowTag label="OUR IMPACT" variant="teal" />
           </div>
 
           <div className="max-w-[540px]">
@@ -276,7 +276,7 @@ export default function HomePage() {
       >
         <div className="max-w-[1280px] mx-auto">
           <div className="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-16">
-            <EyebrowTag label="WHAT WE OFFER" variant="amber" />
+            <EyebrowTag label="WHAT WE OFFER" variant="sunburst" />
             <motion.h2
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -346,7 +346,7 @@ export default function HomePage() {
       <section className="w-full bg-uhc-canvas py-24 md:py-32 px-6 md:px-10">
         <div className="max-w-[1280px] mx-auto">
           <div className="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-16">
-            <EyebrowTag label="BEYOND THE PROGRAM" variant="amber" />
+            <EyebrowTag label="BEYOND THE PROGRAM" variant="teal" />
             <motion.h2
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -393,7 +393,7 @@ export default function HomePage() {
                   }`}
                 >
                   <div className="flex items-center gap-4 mb-3">
-                    <span className="w-3.5 h-3.5 bg-uhc-amber rotate-45 inline-block shrink-0" />
+                    <span className="w-3.5 h-3.5 bg-uhc-teal rotate-45 inline-block shrink-0" />
                     <h4 className="type-h4 text-uhc-charcoal">{item.title}</h4>
                   </div>
                   <p className="type-h5 text-uhc-slate text-[18px] leading-[1.4] pl-7 max-w-[540px]">
@@ -413,7 +413,7 @@ export default function HomePage() {
       <section className="w-full bg-uhc-canvas py-24 md:py-32 px-6 md:px-10">
         <div className="max-w-[1280px] mx-auto">
           <div className="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-14">
-            <EyebrowTag label="UPCOMING" variant="amber" />
+            <EyebrowTag label="UPCOMING" variant="teal" />
             <div className="flex flex-col items-start md:items-end gap-4 max-w-[560px]">
               <motion.h2
                 initial={{ opacity: 0, y: 20 }}

@@ -20,7 +20,7 @@ export default function NotFound() {
         <motion.div
           animate={{ rotate: 360 }}
           transition={ROTATE_10S}
-          className="w-[88px] h-[88px] sm:w-[130px] sm:h-[130px] md:w-[156px] md:h-[156px] text-uhc-amber [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
+          className="w-[88px] h-[88px] sm:w-[130px] sm:h-[130px] md:w-[156px] md:h-[156px] text-uhc-teal [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
           aria-hidden="true"
           dangerouslySetInnerHTML={{ __html: SVG_SHAPES.flowerFourPetal }}
         />

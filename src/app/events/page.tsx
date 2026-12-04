@@ -12,7 +12,7 @@ export default function EventsPage() {
       {/* Header Intro (White) */}
       <section className="w-full bg-uhc-white pt-[150px] md:pt-[180px] pb-20 px-6 md:px-10">
         <div className="max-w-[1280px] mx-auto flex flex-col md:flex-row md:items-start justify-between gap-8">
-          <EyebrowTag label="Events" variant="amber" />
+          <EyebrowTag label="Events" variant="teal" />
           <motion.h2
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}

@@ -15,7 +15,7 @@ export default function ThankYouPage() {
       <section className="w-full bg-uhc-canvas pt-[150px] md:pt-[180px] pb-0 flex flex-col items-center">
         <div className="max-w-[900px] mx-auto px-6 flex flex-col items-center text-center pb-24 md:pb-32">
           <div className="mb-8">
-            <EyebrowTag label="MESSAGE RECEIVED" variant="amber" />
+            <EyebrowTag label="MESSAGE RECEIVED" variant="teal" />
           </div>
 
           {/* Mint scalloped badge with Deep Indigo H1 */}

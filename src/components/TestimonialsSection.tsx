@@ -92,7 +92,7 @@ export function TestimonialsSection() {
     <section className="w-full bg-uhc-deep-indigo text-uhc-canvas py-24 md:py-32 overflow-hidden">
       <div className="max-w-[1280px] mx-auto px-6 md:px-10 mb-14">
         <div className="flex flex-col md:flex-row md:items-start justify-between gap-8">
-          <EyebrowTag label="Testomionals" variant="amber" />
+          <EyebrowTag label="Testomionals" variant="sunburst" />
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

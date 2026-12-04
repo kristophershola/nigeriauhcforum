@@ -25,7 +25,7 @@ export function CtaButton({
         transition={SPRING_SNAPPY}
         className="inline-flex items-stretch h-[54px] overflow-hidden cursor-pointer select-none"
       >
-        <div className="bg-uhc-sunburst text-uhc-charcoal px-7 flex items-center justify-center type-recoleta-label text-[17px] font-medium tracking-[0.01em] transition-colors duration-200 group-hover:bg-uhc-amber">
+        <div className="bg-uhc-sunburst text-uhc-charcoal px-7 flex items-center justify-center type-recoleta-label text-[17px] font-medium tracking-[0.01em] transition-colors duration-200 group-hover:bg-uhc-buttercream">
           {label}
         </div>
         <div className="bg-uhc-periwinkle w-[54px] flex items-center justify-center shrink-0 transition-colors duration-200 group-hover:bg-uhc-sky-wash">

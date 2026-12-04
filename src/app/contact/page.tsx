@@ -32,7 +32,7 @@ export default function ContactPage() {
         <div className="max-w-[1280px] mx-auto relative">
           {/* Header Row */}
           <div className="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-14">
-            <EyebrowTag label="GET IN TOUCH" variant="amber" />
+            <EyebrowTag label="GET IN TOUCH" variant="teal" />
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -43,12 +43,12 @@ export default function ContactPage() {
             </motion.h1>
           </div>
 
-          {/* Rotating 4-petal amber flower accent at top-right of form card */}
+          {/* Rotating 4-petal teal flower accent at top-right of form card */}
           <motion.div
             animate={{ rotate: 360 }}
             transition={ROTATE_20S}
             aria-hidden="true"
-            className="hidden lg:block absolute top-[118px] right-[-18px] z-20 w-[62px] h-[62px] text-uhc-amber pointer-events-none [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
+            className="hidden lg:block absolute top-[118px] right-[-18px] z-20 w-[62px] h-[62px] text-uhc-teal pointer-events-none [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
             dangerouslySetInnerHTML={{ __html: SVG_SHAPES.flowerFourPetal }}
           />
 
@@ -208,7 +208,7 @@ export default function ContactPage() {
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
                     transition={SPRING_SNAPPY}
-                    className="bg-uhc-sunburst hover:bg-uhc-amber text-uhc-charcoal px-10 py-4 type-recoleta-label text-[16px] font-medium cursor-pointer transition-colors disabled:opacity-60"
+                    className="bg-uhc-sunburst hover:bg-uhc-buttercream text-uhc-charcoal px-10 py-4 type-recoleta-label text-[16px] font-medium cursor-pointer transition-colors disabled:opacity-60"
                   >
                     {submitting ? "Sending..." : "Send Message"}
                   </motion.button>

@@ -36,7 +36,7 @@ export function FaqSection() {
       <div className="max-w-[1280px] mx-auto">
         {/* Header Row */}
         <div className="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-14">
-          <EyebrowTag label="FAQ'S" variant="amber" />
+          <EyebrowTag label="FAQ'S" variant="sunburst" />
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

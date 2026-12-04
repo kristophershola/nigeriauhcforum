@@ -58,7 +58,7 @@ export default function ProgramsPage() {
       <section className="w-full bg-uhc-canvas pt-[150px] md:pt-[180px] pb-0">
         <div className="max-w-[1280px] mx-auto px-6 md:px-10 pb-24 md:pb-32">
           <div className="flex flex-col md:flex-row md:items-start justify-between gap-8">
-            <EyebrowTag label="WHAT WE OFFER" variant="amber" />
+            <EyebrowTag label="WHAT WE OFFER" variant="teal" />
             <motion.h2
               initial={{ opacity: 0, y: 22 }}
               animate={{ opacity: 1, y: 0 }}
@@ -91,7 +91,7 @@ export default function ProgramsPage() {
                 <div className="flex flex-col items-start gap-6">
                   <EyebrowTag
                     label={prog.badge}
-                    variant="amber"
+                    variant="indigo"
                     animate={false}
                   />
                   <h4 className="type-h4 editorial-indent text-[26px] md:text-[30px] leading-[1.12]">

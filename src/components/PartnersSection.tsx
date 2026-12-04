@@ -29,7 +29,7 @@ export function PartnersSection() {
         <div className="max-w-[1200px] mx-auto">
           {/* Header Row */}
           <div className="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-16">
-            <EyebrowTag label="OUR PARTNERS" variant="amber" />
+            <EyebrowTag label="OUR PARTNERS" variant="teal" />
             <motion.h2
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}

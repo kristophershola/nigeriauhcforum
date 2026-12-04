@@ -76,13 +76,13 @@ export default function AboutPage() {
       {/* 1. ABOUT HERO */}
       <section className="relative w-full bg-uhc-canvas pt-[120px] md:pt-[140px] pb-20 px-6 md:px-10">
         <div className="max-w-[1280px] mx-auto relative">
-          {/* Decorative Amber Ticket Sticker (top-left) */}
+          {/* Decorative Cobalt Ticket Sticker (top-left) */}
           <motion.div
             initial={{ opacity: 0, rotate: -18, scale: 0.85 }}
             animate={{ opacity: 1, rotate: -12, scale: 1 }}
             transition={SPRING_BOUNCY}
             aria-hidden="true"
-            className="hidden md:block absolute top-6 left-2 w-[78px] h-[54px] text-uhc-amber [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
+            className="hidden md:block absolute top-6 left-2 w-[78px] h-[54px] text-uhc-cobalt [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
             dangerouslySetInnerHTML={{ __html: SVG_SHAPES.ticketSticker }}
           />
 
@@ -141,7 +141,7 @@ export default function AboutPage() {
       <section className="w-full bg-uhc-deep-indigo text-uhc-canvas py-24 md:py-32 px-6 md:px-10 mt-10">
         <div className="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 flex flex-col items-start gap-8">
-            <EyebrowTag label="OUR GOAL" variant="amber" />
+            <EyebrowTag label="OUR GOAL" variant="sunburst" />
             <motion.h3
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -191,7 +191,7 @@ export default function AboutPage() {
       >
         <div className="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           <div className="lg:col-span-5 flex flex-col items-start gap-8 lg:sticky lg:top-[100px]">
-            <EyebrowTag label="OUR VALUES" variant="amber" />
+            <EyebrowTag label="OUR VALUES" variant="teal" />
             <motion.h2
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -213,7 +213,7 @@ export default function AboutPage() {
                 transition={{ ...SPRING_BOUNCY, delay: idx * 0.08 }}
                 className="bg-uhc-white p-7 md:p-9 flex flex-col sm:flex-row sm:items-start gap-6 md:gap-10"
               >
-                <span className="type-h3 text-uhc-amber leading-none shrink-0">
+                <span className="type-h3 text-uhc-cobalt leading-none shrink-0">
                   {val.num}
                 </span>
                 <div className="flex flex-col gap-2">
@@ -235,7 +235,7 @@ export default function AboutPage() {
       >
         <div className="max-w-[1280px] mx-auto">
           <div className="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-16">
-            <EyebrowTag label="OUR TEAM" variant="amber" />
+            <EyebrowTag label="OUR TEAM" variant="teal" />
             <motion.h2
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
