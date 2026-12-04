@@ -19,39 +19,38 @@ const SLIDES: TestimonialSlide[] = [
     quote:
       "“The program gave me practical tools, but the biggest change was how I started seeing myself.”",
     image: "/images/7mFCieXKUkjwFrOzQr10blzblc.png",
-    bg: "#FFF64A",
-    textColor: "#1D1707",
+    bg: "var(--uhc-sunburst)",
+    textColor: "var(--uhc-charcoal)",
   },
   {
     name: "ELIZABETH",
     quote:
       "“The program gave me practical tools, but the biggest change was how I started seeing myself.”",
     image: "/images/qbK2f1NyWDhV0Aebb0yLc3QWc.png",
-    bg: "#FFA5C8",
-    textColor: "#1D1707",
+    bg: "var(--uhc-mint)",
+    textColor: "var(--uhc-charcoal)",
   },
   {
     name: "ELIZABETH",
     quote:
       "“The program gave me practical tools, but the biggest change was how I started seeing myself.”",
     image: "/images/WaoouEd0NCwuJIMF4aGb8SP9kA.jpg",
-    bg: "#C69FF4",
-    textColor: "#1D1707",
+    bg: "var(--uhc-periwinkle)",
+    textColor: "var(--uhc-charcoal)",
   },
   {
     name: "ELIZABETH",
     quote:
       "“The program gave me practical tools, but the biggest change was how I started seeing myself.”",
     image: "/images/A8TWxz9565zHUQEDRPpngiuwTg.png",
-    bg: "#FEA268",
-    textColor: "#1D1707",
+    bg: "var(--uhc-sky-wash)",
+    textColor: "var(--uhc-charcoal)",
   },
 ];
 
 function QuoteMaskImage({ src, alt }: { src: string; alt: string }) {
   const uid = useId().replace(/:/g, "");
   const clipId = `quote-mask-${uid}`;
-  // Exact geometric closing-quotation-mark / comma silhouette seen in reference screenshot
   return (
     <svg
       viewBox="0 0 220 310"
@@ -83,7 +82,6 @@ export function TestimonialsSection() {
   const prev = () => setActive((i) => (i - 1 + SLIDES.length) % SLIDES.length);
   const next = () => setActive((i) => (i + 1) % SLIDES.length);
 
-  // Order slides so the active slide is centered with prev on left and next on right
   const orderedIndices = [
     (active - 1 + SLIDES.length) % SLIDES.length,
     active,
@@ -91,16 +89,16 @@ export function TestimonialsSection() {
   ];
 
   return (
-    <section className="w-full bg-[#760533] text-[#FEFAEF] py-24 md:py-32 overflow-hidden">
+    <section className="w-full bg-uhc-deep-indigo text-uhc-canvas py-24 md:py-32 overflow-hidden">
       <div className="max-w-[1280px] mx-auto px-6 md:px-10 mb-14">
         <div className="flex flex-col md:flex-row md:items-start justify-between gap-8">
-          <EyebrowTag label="Testomionals" variant="orange" />
+          <EyebrowTag label="Testomionals" variant="amber" />
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={VIEWPORT_ONCE}
             transition={SPRING_SNAPPY}
-            className="type-h2 text-[#FFB497] editorial-indent max-w-[540px]"
+            className="type-h2 text-uhc-sky-wash editorial-indent max-w-[540px]"
           >
             What Women Say About Our Programs.
           </motion.h2>
@@ -151,31 +149,37 @@ export function TestimonialsSection() {
           </div>
         </div>
 
-        {/* Exact Chunky Peach Arrow Controls */}
+        {/* Chunky Arrow Controls styled with UHC tokens */}
         <div className="mt-8 flex items-center justify-center gap-3">
           <button
             type="button"
             onClick={prev}
             aria-label="Previous testimonial"
-            className="w-[46px] h-[34px] flex items-center justify-center cursor-pointer transition-transform hover:scale-105 active:scale-95"
+            className="w-[46px] h-[34px] flex items-center justify-center cursor-pointer text-uhc-buttercream hover:text-uhc-sunburst transition-all hover:scale-105 active:scale-95"
           >
-            <img
-              src="/images/8UFadWtcntQlvrFgLVdxJIBsQZ4.png"
-              alt="Back Arrow"
-              className="w-full h-full object-contain"
-            />
+            <svg
+              viewBox="0 0 46 34"
+              fill="currentColor"
+              className="w-full h-full"
+              aria-hidden="true"
+            >
+              <path d="M17 0L0 17L17 34H28L18 24H46V10H18L28 0H17Z" />
+            </svg>
           </button>
           <button
             type="button"
             onClick={next}
             aria-label="Next testimonial"
-            className="w-[46px] h-[34px] flex items-center justify-center cursor-pointer transition-transform hover:scale-105 active:scale-95"
+            className="w-[46px] h-[34px] flex items-center justify-center cursor-pointer text-uhc-buttercream hover:text-uhc-sunburst transition-all hover:scale-105 active:scale-95"
           >
-            <img
-              src="/images/c3lZjw4qYoRQCufeXvYnQ234.png"
-              alt="Next Arrow"
-              className="w-full h-full object-contain"
-            />
+            <svg
+              viewBox="0 0 46 34"
+              fill="currentColor"
+              className="w-full h-full"
+              aria-hidden="true"
+            >
+              <path d="M29 0L46 17L29 34H18L28 24H0V10H28L18 0H29Z" />
+            </svg>
           </button>
         </div>
       </div>

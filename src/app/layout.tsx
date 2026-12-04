@@ -16,7 +16,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased selection:bg-[#FFA5C8] selection:text-[#760533]">
+      <body className="antialiased selection:bg-uhc-periwinkle selection:text-uhc-deep-indigo">
         <Navbar />
         <main>{children}</main>
         <Footer />

@@ -39,20 +39,20 @@ export default function TermsAndConditionsPage() {
   return (
     <div className="w-full overflow-x-clip">
       {/* Header */}
-      <section className="w-full bg-white pt-[140px] md:pt-[168px] pb-16 px-6 md:px-10">
+      <section className="w-full bg-uhc-white pt-[140px] md:pt-[168px] pb-16 px-6 md:px-10">
         <div className="max-w-[1000px] mx-auto">
           <motion.h1
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={SPRING_SNAPPY}
-            className="type-h2 text-[#1D1707] text-[40px] md:text-[52px] mb-4"
+            className="type-h2 text-uhc-charcoal text-[40px] md:text-[52px] mb-4"
           >
             Terms &amp; Conditions
           </motion.h1>
-          <p className="type-body text-[#646464] mb-6">
+          <p className="type-body text-uhc-slate mb-6">
             The conditions for using this website and its services.
           </p>
-          <div className="inline-block bg-[#760533] text-[#FEFAEF] px-5 py-3 text-[13px] font-medium uppercase tracking-[0.04em]">
+          <div className="inline-block bg-uhc-deep-indigo text-uhc-canvas px-5 py-3 text-[13px] font-medium uppercase tracking-[0.04em]">
             Template terms • Replace with terms approved for your organization
             before publishing.
           </div>
@@ -60,21 +60,21 @@ export default function TermsAndConditionsPage() {
       </section>
 
       {/* Sections */}
-      <section className="w-full bg-[#FEFAEF] py-20 px-6 md:px-10">
+      <section className="w-full bg-uhc-canvas py-20 px-6 md:px-10">
         <div className="max-w-[1000px] mx-auto flex flex-col">
           {SECTIONS.map((s, idx) => (
             <article
               key={s.title}
               className={`py-8 ${
                 idx !== 0
-                  ? "border-t-2 border-dotted border-[#1D1707]/25"
+                  ? "border-t-2 border-dotted border-uhc-periwinkle"
                   : "pt-0"
               }`}
             >
-              <h2 className="type-h4 text-[#1D1707] text-[24px] mb-3">
+              <h2 className="type-h4 text-uhc-charcoal text-[24px] mb-3">
                 {s.title}
               </h2>
-              <p className="type-body text-[#3D3D3D] text-[16px] leading-[1.6]">
+              <p className="type-body text-uhc-slate text-[16px] leading-[1.6]">
                 {s.body}
               </p>
             </article>

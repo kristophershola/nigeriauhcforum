@@ -11,6 +11,7 @@ interface SvgMaskImageProps {
   alt: string;
   className?: string;
   bgColor?: string;
+  bgGradient?: { from: string; to: string };
   preserveAspectRatio?: string;
 }
 
@@ -20,11 +21,13 @@ export function SvgMaskImage({
   alt,
   className = "",
   bgColor,
+  bgGradient,
   preserveAspectRatio = "xMidYMid slice",
 }: SvgMaskImageProps) {
   const uid = useId().replace(/:/g, "");
   const def = MASK_PATHS[mask];
   const clipId = `clip-${mask}-${uid}`;
+  const gradId = `grad-${mask}-${uid}`;
   const [, , vbW, vbH] = def.viewBox.split(" ").map(Number);
 
   return (
@@ -41,8 +44,19 @@ export function SvgMaskImage({
             <path key={i} d={d} />
           ))}
         </clipPath>
+        {bgGradient && (
+          <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor={bgGradient.from} />
+            <stop offset="100%" stopColor={bgGradient.to} />
+          </linearGradient>
+        )}
       </defs>
-      {bgColor &&
+      {bgGradient &&
+        def.paths.map((d, i) => (
+          <path key={`grad-bg-${i}`} d={d} fill={`url(#${gradId})`} />
+        ))}
+      {!bgGradient &&
+        bgColor &&
         def.paths.map((d, i) => <path key={`bg-${i}`} d={d} fill={bgColor} />)}
       <image
         href={src}

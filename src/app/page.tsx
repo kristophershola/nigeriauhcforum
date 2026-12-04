@@ -26,21 +26,24 @@ const OFFER_CARDS = [
     description:
       "Practical Workshops For Building Skills That Move Careers Forward.",
     image: "/images/uCdz7a5zQNJbKggRwj4j6dg3IPA.png",
-    barBg: "#FFA5C8",
+    barBg: "var(--uhc-sky-wash)",
+    underlineColor: "var(--uhc-deep-ocean)",
     href: "/programs#workshops",
   },
   {
     title: "Internships",
     description: "Real Work Experience That Helps Women Start Their Careers.",
     image: "/images/7mFCieXKUkjwFrOzQr10blzblc.png",
-    barBg: "#FFF64A",
+    barBg: "var(--uhc-sunburst)",
+    underlineColor: "var(--uhc-ochre)",
     href: "/programs#internships",
   },
   {
     title: "Fellowships",
     description: "A Fellowship For Women Ready To Grow Into Leadership.",
     image: "/images/A8TWxz9565zHUQEDRPpngiuwTg.png",
-    barBg: "#FEA268",
+    barBg: "var(--uhc-mint)",
+    underlineColor: "var(--uhc-deep-teal)",
     href: "/programs#fellowships",
   },
 ];
@@ -67,13 +70,13 @@ export default function HomePage() {
   return (
     <div className="w-full overflow-x-clip">
       {/* 1. HERO SECTION */}
-      <section className="relative w-full bg-[#760533] text-[#FEFAEF] pt-[100px] md:pt-[118px] flex flex-col justify-between min-h-[760px] lg:min-h-[840px]">
-        {/* Rotating 4-petal orange flower (exact 20s linear infinite) */}
+      <section className="relative w-full bg-uhc-deep-indigo text-uhc-canvas pt-[100px] md:pt-[118px] flex flex-col justify-between min-h-[760px] lg:min-h-[840px]">
+        {/* Rotating 4-petal amber flower (exact 20s linear infinite) */}
         <motion.div
           animate={{ rotate: 360 }}
           transition={ROTATE_20S}
           aria-hidden="true"
-          className="hidden md:block absolute top-[96px] left-[44px] w-[72px] h-[72px] text-[#FF852F] pointer-events-none [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
+          className="hidden md:block absolute top-[96px] left-[44px] w-[72px] h-[72px] text-uhc-amber pointer-events-none [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
           dangerouslySetInnerHTML={{ __html: SVG_SHAPES.flowerFourPetal }}
         />
 
@@ -85,7 +88,7 @@ export default function HomePage() {
                 initial={{ opacity: 0, y: 28 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ ...SPRING_SNAPPY, delay: 0.1 }}
-                className="type-h1 text-[#FFB497] editorial-indent max-w-[820px]"
+                className="type-h1 text-uhc-sky-wash editorial-indent max-w-[820px]"
               >
                 We Empowering Women To Achieve And Thrive.
               </motion.h1>
@@ -96,7 +99,7 @@ export default function HomePage() {
                 transition={{ ...SPRING_SNAPPY, delay: 0.35 }}
                 className="mt-10 md:mt-12 md:ml-[240px] flex flex-col items-start gap-7"
               >
-                <h4 className="type-h4 text-[#FEFAEF] text-[24px] md:text-[28px] max-w-[260px] leading-[1.15]">
+                <h4 className="type-h4 text-uhc-canvas text-[24px] md:text-[28px] max-w-[260px] leading-[1.15]">
                   get skills, jobs, and confidence.
                 </h4>
                 <CtaButton label="Start Your Journey" href="/programs" />
@@ -114,8 +117,8 @@ export default function HomePage() {
                 <SvgMaskImage
                   mask="heroKeyhole"
                   src="/images/Enu4cHZCaJ1isDCREV3ouifxFw.png"
-                  alt="Smiling woman portrait in pink keyhole frame"
-                  bgColor="#FFA5C8"
+                  alt="Smiling woman portrait in buttercream keyhole frame"
+                  bgColor="var(--uhc-buttercream)"
                   className="w-full h-auto"
                 />
               </div>
@@ -130,11 +133,11 @@ export default function HomePage() {
       {/* 2. OUR IMPACT SECTION */}
       <section
         id="our-impact"
-        className="w-full bg-[#FEFAEF] pt-24 md:pt-32 pb-20"
+        className="w-full bg-uhc-canvas pt-24 md:pt-32 pb-20"
       >
         <div className="max-w-[1280px] mx-auto px-6 md:px-10 mb-14 md:mb-16">
           <div className="mb-8">
-            <EyebrowTag label="OUR IMPACT" variant="orange" />
+            <EyebrowTag label="OUR IMPACT" variant="amber" />
           </div>
 
           <div className="max-w-[540px]">
@@ -143,7 +146,7 @@ export default function HomePage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_ONCE}
               transition={SPRING_SNAPPY}
-              className="type-h3 text-[#1D1707] editorial-indent mb-6"
+              className="type-h3 text-uhc-charcoal editorial-indent mb-6"
             >
               The Impact We’ve Made In Women’s Empowerment.
             </motion.h3>
@@ -152,7 +155,7 @@ export default function HomePage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_ONCE}
               transition={{ ...SPRING_SNAPPY, delay: 0.15 }}
-              className="type-recoleta-label text-[16px] leading-[1.4] text-[#646464] md:ml-[148px] max-w-[270px]"
+              className="type-recoleta-label text-[16px] leading-[1.4] text-uhc-slate md:ml-[148px] max-w-[270px]"
             >
               Six Years Of Creating Opportunities For Women To Learn, Work,
               Lead, And Grow.
@@ -166,24 +169,27 @@ export default function HomePage() {
             {
               value: "6+",
               label: "YEARS RUNNING",
-              bg: "#FFB497",
-              text: "#760533",
+              bg: "var(--uhc-sky-wash)",
+              numberColor: "var(--uhc-deep-indigo)",
+              labelColor: "var(--uhc-deep-indigo)",
               widthClass: "w-[80%] sm:w-[68%] lg:w-[54%]",
               delay: 0.05,
             },
             {
               value: "80%",
               label: "JOB PLACEMENT RATE",
-              bg: "#FD7A5C",
-              text: "#760533",
+              bg: "var(--uhc-cerulean)",
+              numberColor: "var(--uhc-canvas)",
+              labelColor: "var(--uhc-canvas)",
               widthClass: "w-[90%] sm:w-[78%] lg:w-[65%]",
               delay: 0.18,
             },
             {
               value: "500+",
               label: "WOMEN EMPOWERED",
-              bg: "#760533",
-              text: "#FFB497",
+              bg: "var(--uhc-deep-indigo)",
+              numberColor: "var(--uhc-sunburst)",
+              labelColor: "var(--uhc-canvas)",
               widthClass: "w-[98%] sm:w-[88%] lg:w-[76%]",
               delay: 0.3,
             },
@@ -195,15 +201,21 @@ export default function HomePage() {
               viewport={VIEWPORT_ONCE}
               transition={{ ...SPRING_SNAPPY, delay: stat.delay }}
               className={`${stat.widthClass} rounded-l-full py-7 md:py-9 px-8 md:px-14 flex items-center gap-6 md:gap-8`}
-              style={{ backgroundColor: stat.bg, color: stat.text }}
+              style={{ backgroundColor: stat.bg }}
             >
               <span
                 className="font-semibold text-[48px] md:text-[68px] leading-none tracking-[-0.02em]"
-                style={{ fontFamily: "var(--font-recoleta-semibold)" }}
+                style={{
+                  fontFamily: "var(--font-recoleta-semibold)",
+                  color: stat.numberColor,
+                }}
               >
                 {stat.value}
               </span>
-              <span className="type-eyebrow text-[13px] md:text-[15px] tracking-[0.04em]">
+              <span
+                className="type-eyebrow text-[13px] md:text-[15px] tracking-[0.04em]"
+                style={{ color: stat.labelColor }}
+              >
                 {stat.label}
               </span>
             </motion.div>
@@ -212,11 +224,11 @@ export default function HomePage() {
       </section>
 
       {/* 3. FEATURED QUOTE SPOTLIGHT — ELIZABETH */}
-      <section className="w-full bg-[#FEFAEF] pt-8">
-        <div className="w-full bg-white rounded-t-[40px] md:rounded-t-[56px] py-20 md:py-28 px-6 md:px-10">
+      <section className="w-full bg-uhc-canvas pt-8">
+        <div className="w-full bg-uhc-white rounded-t-[40px] md:rounded-t-[56px] py-20 md:py-28 px-6 md:px-10">
           <div className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
             <div className="md:col-span-2 self-start md:pt-2">
-              <span className="type-eyebrow text-[#1D1707] text-[14px]">
+              <span className="type-eyebrow text-uhc-charcoal text-[14px]">
                 ELIZABETH
               </span>
             </div>
@@ -233,6 +245,10 @@ export default function HomePage() {
                   mask="elizabethSquircle"
                   src="/images/qbK2f1NyWDhV0Aebb0yLc3QWc.png"
                   alt="Elizabeth smiling"
+                  bgGradient={{
+                    from: "var(--uhc-periwinkle)",
+                    to: "var(--uhc-mint)",
+                  }}
                   className="w-full h-auto"
                 />
               </div>
@@ -245,7 +261,7 @@ export default function HomePage() {
               transition={{ ...SPRING_SNAPPY, delay: 0.15 }}
               className="md:col-span-6"
             >
-              <h2 className="type-h2 text-[#760533] editorial-indent text-[32px] md:text-[42px] leading-[1.1]">
+              <h2 className="type-h2 text-uhc-deep-indigo editorial-indent text-[32px] md:text-[42px] leading-[1.1]">
                 “This Program Gave Me The Confidence To Move Forward.”
               </h2>
             </motion.div>
@@ -256,17 +272,17 @@ export default function HomePage() {
       {/* 4. WHAT WE OFFER SECTION */}
       <section
         id="what-we-offer"
-        className="w-full bg-[#760533] text-[#FEFAEF] py-24 md:py-32 px-6 md:px-10"
+        className="w-full bg-uhc-deep-indigo text-uhc-canvas py-24 md:py-32 px-6 md:px-10"
       >
         <div className="max-w-[1280px] mx-auto">
           <div className="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-16">
-            <EyebrowTag label="WHAT WE OFFER" variant="orange" />
+            <EyebrowTag label="WHAT WE OFFER" variant="amber" />
             <motion.h2
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_ONCE}
               transition={SPRING_SNAPPY}
-              className="type-h2 text-[#FFB497] editorial-indent max-w-[540px]"
+              className="type-h2 text-uhc-sky-wash editorial-indent max-w-[540px]"
             >
               Programs Designed To Help Women Move Forward.
             </motion.h2>
@@ -284,7 +300,7 @@ export default function HomePage() {
               >
                 <Link
                   href={card.href}
-                  className="group block relative overflow-hidden bg-white"
+                  className="group block relative overflow-hidden bg-uhc-white"
                 >
                   <div className="aspect-[4/4.3] w-full overflow-hidden">
                     <img
@@ -295,18 +311,21 @@ export default function HomePage() {
                     />
                   </div>
 
-                  {/* Colored bottom bar that expands smoothly on hover */}
+                  {/* Colored bottom bar */}
                   <div
-                    className="px-6 py-5 transition-all duration-300 text-[#1D1707]"
+                    className="px-6 py-5 transition-all duration-300 text-uhc-charcoal"
                     style={{ backgroundColor: card.barBg }}
                   >
-                    <h4 className="type-h4 text-[26px] md:text-[28px] text-[#1D1707]">
+                    <h4 className="type-h4 text-[26px] md:text-[28px] text-uhc-charcoal">
                       {card.title}
                     </h4>
-                    <p className="mt-2.5 text-[15px] leading-[1.35] text-[#1D1707]/85">
+                    <p className="mt-2.5 text-[15px] leading-[1.35] text-uhc-charcoal/85">
                       {card.description}
                     </p>
-                    <span className="inline-block mt-4 type-eyebrow text-[12px] tracking-[0.04em] dotted-underline">
+                    <span
+                      className="inline-block mt-4 type-eyebrow text-[12px] tracking-[0.04em] pb-[3px] border-b-2 border-dotted text-uhc-charcoal"
+                      style={{ borderBottomColor: card.underlineColor }}
+                    >
                       Find out more
                     </span>
                   </div>
@@ -324,16 +343,16 @@ export default function HomePage() {
       <PartnersSection />
 
       {/* 7. BEYOND THE PROGRAM SECTION */}
-      <section className="w-full bg-[#FEFAEF] py-24 md:py-32 px-6 md:px-10">
+      <section className="w-full bg-uhc-canvas py-24 md:py-32 px-6 md:px-10">
         <div className="max-w-[1280px] mx-auto">
           <div className="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-16">
-            <EyebrowTag label="BEYOND THE PROGRAM" variant="orange" />
+            <EyebrowTag label="BEYOND THE PROGRAM" variant="amber" />
             <motion.h2
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_ONCE}
               transition={SPRING_SNAPPY}
-              className="type-h2 text-[#1D1707] editorial-indent max-w-[540px]"
+              className="type-h2 text-uhc-charcoal editorial-indent max-w-[540px]"
             >
               Support That Goes Beyond The Classroom.
             </motion.h2>
@@ -368,14 +387,16 @@ export default function HomePage() {
                   viewport={VIEWPORT_ONCE}
                   transition={{ ...SPRING_SNAPPY, delay: idx * 0.1 }}
                   className={`py-8 ${
-                    idx !== 0 ? "border-t-2 border-dotted border-[#1D1707]/25" : "pt-0"
+                    idx !== 0
+                      ? "border-t-2 border-dotted border-uhc-periwinkle"
+                      : "pt-0"
                   }`}
                 >
                   <div className="flex items-center gap-4 mb-3">
-                    <span className="w-3.5 h-3.5 bg-[#FF852F] rotate-45 inline-block shrink-0" />
-                    <h4 className="type-h4 text-[#1D1707]">{item.title}</h4>
+                    <span className="w-3.5 h-3.5 bg-uhc-amber rotate-45 inline-block shrink-0" />
+                    <h4 className="type-h4 text-uhc-charcoal">{item.title}</h4>
                   </div>
-                  <p className="type-h5 text-[#646464] text-[18px] leading-[1.4] pl-7 max-w-[540px]">
+                  <p className="type-h5 text-uhc-slate text-[18px] leading-[1.4] pl-7 max-w-[540px]">
                     {item.description}
                   </p>
                 </motion.div>
@@ -389,23 +410,23 @@ export default function HomePage() {
       <TestimonialsSection />
 
       {/* 9. UPCOMING EVENTS SECTION */}
-      <section className="w-full bg-[#FEFAEF] py-24 md:py-32 px-6 md:px-10">
+      <section className="w-full bg-uhc-canvas py-24 md:py-32 px-6 md:px-10">
         <div className="max-w-[1280px] mx-auto">
           <div className="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-14">
-            <EyebrowTag label="UPCOMING" variant="orange" />
+            <EyebrowTag label="UPCOMING" variant="amber" />
             <div className="flex flex-col items-start md:items-end gap-4 max-w-[560px]">
               <motion.h2
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={VIEWPORT_ONCE}
                 transition={SPRING_SNAPPY}
-                className="type-h2 text-[#1D1707] editorial-indent"
+                className="type-h2 text-uhc-charcoal editorial-indent"
               >
                 Events Bringing Women Together To Learn And Connect.
               </motion.h2>
               <Link
                 href="/events"
-                className="type-recoleta-label text-[#760533] dotted-underline hover:text-[#FF852F] transition-colors"
+                className="type-recoleta-label text-uhc-deep-indigo dotted-underline hover:text-uhc-teal transition-colors"
               >
                 View all
               </Link>
@@ -421,7 +442,7 @@ export default function HomePage() {
       </section>
 
       {/* 10. PRE-FOOTER CTA BANNER */}
-      <section className="w-full bg-[#760533] text-[#FEFAEF] py-24 md:py-28 px-6 md:px-10">
+      <section className="w-full bg-uhc-deep-indigo text-uhc-canvas py-24 md:py-28 px-6 md:px-10">
         <div className="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 flex flex-col items-start">
             <motion.h1
@@ -429,7 +450,7 @@ export default function HomePage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_ONCE}
               transition={SPRING_SNAPPY}
-              className="type-h1 text-[#FFB497] editorial-indent text-[42px] md:text-[64px] leading-[1.05]"
+              className="type-h1 text-uhc-sky-wash editorial-indent text-[42px] md:text-[64px] leading-[1.05]"
             >
               Help Us Create More Opportunities For Women.
             </motion.h1>
@@ -441,7 +462,7 @@ export default function HomePage() {
               transition={{ ...SPRING_SNAPPY, delay: 0.15 }}
               className="mt-8 md:ml-[148px] flex flex-col items-start gap-7"
             >
-              <p className="type-body text-[#FEFAEF]/90 max-w-[360px] text-[17px] leading-[1.4]">
+              <p className="type-body text-uhc-canvas/90 max-w-[360px] text-[17px] leading-[1.4]">
                 Your support helps more women access training, mentorship, and
                 career opportunities.
               </p>
@@ -462,7 +483,7 @@ export default function HomePage() {
                 mask="ctaThreeArch"
                 src="/images/fKPjHsub6DxwMdMofAO5ztkMf0.png"
                 alt="Group of smiling women together"
-                bgColor="#FFFFFF"
+                bgColor="var(--uhc-white)"
                 className="w-full h-auto"
               />
             </div>

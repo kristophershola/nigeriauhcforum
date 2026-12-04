@@ -25,16 +25,16 @@ export function CtaButton({
         transition={SPRING_SNAPPY}
         className="inline-flex items-stretch h-[54px] overflow-hidden cursor-pointer select-none"
       >
-        <div className="bg-[#FFF64A] text-[#1D1707] px-7 flex items-center justify-center type-recoleta-label text-[17px] font-medium tracking-[0.01em] transition-colors duration-200 group-hover:bg-[#fffa78]">
+        <div className="bg-uhc-sunburst text-uhc-charcoal px-7 flex items-center justify-center type-recoleta-label text-[17px] font-medium tracking-[0.01em] transition-colors duration-200 group-hover:bg-uhc-amber">
           {label}
         </div>
-        <div className="bg-[#C69FF4] w-[54px] flex items-center justify-center shrink-0 transition-colors duration-200 group-hover:bg-[#d2b3f7]">
+        <div className="bg-uhc-periwinkle w-[54px] flex items-center justify-center shrink-0 transition-colors duration-200 group-hover:bg-uhc-sky-wash">
           <motion.span
             variants={{
               hover: { rotate: 90, scale: 1.08 },
             }}
             transition={SPRING_SNAPPY}
-            className="w-[26px] h-[26px] text-[#1D1707] block [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
+            className="w-[26px] h-[26px] text-uhc-deep-indigo block [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
             dangerouslySetInnerHTML={{ __html: SVG_SHAPES.starburst }}
           />
         </div>

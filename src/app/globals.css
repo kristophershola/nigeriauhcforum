@@ -2,36 +2,33 @@
 @import "./fonts.css";
 
 :root {
-  /* Exact color tokens from https://feminist.framer.website/ */
-  --color-burgundy: #760533;
-  --color-burgundy-dark: #48001d;
-  --color-burgundy-deep: #691036;
-  --color-ink: #1d1707;
-  --color-cream: #fefaef;
-  --color-cream-warm: #fffaeb;
-  --color-cream-nav: #f4eedc;
-  --color-white: #ffffff;
-  --color-pink: #ffa5c8;
-  --color-pink-soft: #f5b7d2;
-  --color-pink-light: #ffbadb;
-  --color-peach: #ffb497;
-  --color-peach-soft: #f6b7a0;
-  --color-orange-soft: #fea268;
-  --color-orange: #ff852f;
-  --color-coral: #fd7a5c;
-  --color-yellow: #fff64a;
-  --color-lime: #c8f341;
-  --color-lime-soft: #d7ff85;
-  --color-forest: #1e5c46;
-  --color-purple-dark: #4e019d;
-  --color-purple: #c69ff4;
-  --color-lavender: #edb2ff;
-  --color-lavender-soft: #d2c4f5;
-  --color-sky: #c7e4f4;
-  --color-sky-dark: #98c5d4;
-  --color-muted: #757575;
-  --color-muted-dark: #3d3d3d;
-  --color-border: #e8e8e8;
+  /* Nigeria UHC Forum — Centralised 16-Colour Palette */
+  /* Core Brand */
+  --uhc-cobalt: #4060D0;
+  --uhc-cerulean: #4090C0;
+  --uhc-teal: #2E9A87;
+  --uhc-sunburst: #E3D438;
+
+  /* Deep & Dark */
+  --uhc-deep-indigo: #1F2D6B;
+  --uhc-deep-ocean: #1D5675;
+  --uhc-deep-teal: #185C50;
+
+  /* Warm Accents */
+  --uhc-ochre: #9E8C14;
+  --uhc-amber: #E07A2F;
+
+  /* Soft Surfaces & Tints */
+  --uhc-periwinkle: #DCE3FA;
+  --uhc-sky-wash: #D8ECF6;
+  --uhc-mint: #D4EFE9;
+  --uhc-buttercream: #FAF6CC;
+
+  /* Neutrals */
+  --uhc-charcoal: #232D35;
+  --uhc-slate: #647482;
+  --uhc-canvas: #F6F8FA;
+  --uhc-white: #FFFFFF;
 
   /* Exact font stacks */
   --font-recoleta-medium: "Recoleta Medium", Georgia, serif;
@@ -41,10 +38,30 @@
   --font-mona-var: "Mona Sans Variable", "Mona Sans", system-ui, -apple-system, sans-serif;
 }
 
+@theme inline {
+  --color-uhc-cobalt: var(--uhc-cobalt);
+  --color-uhc-cerulean: var(--uhc-cerulean);
+  --color-uhc-teal: var(--uhc-teal);
+  --color-uhc-sunburst: var(--uhc-sunburst);
+  --color-uhc-deep-indigo: var(--uhc-deep-indigo);
+  --color-uhc-deep-ocean: var(--uhc-deep-ocean);
+  --color-uhc-deep-teal: var(--uhc-deep-teal);
+  --color-uhc-ochre: var(--uhc-ochre);
+  --color-uhc-amber: var(--uhc-amber);
+  --color-uhc-periwinkle: var(--uhc-periwinkle);
+  --color-uhc-sky-wash: var(--uhc-sky-wash);
+  --color-uhc-mint: var(--uhc-mint);
+  --color-uhc-buttercream: var(--uhc-buttercream);
+  --color-uhc-charcoal: var(--uhc-charcoal);
+  --color-uhc-slate: var(--uhc-slate);
+  --color-uhc-canvas: var(--uhc-canvas);
+  --color-uhc-white: var(--uhc-white);
+}
+
 html {
   scroll-behavior: smooth;
-  background-color: var(--color-cream);
-  color: var(--color-ink);
+  background-color: var(--uhc-canvas);
+  color: var(--uhc-charcoal);
   font-family: var(--font-mona);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -53,8 +70,8 @@ html {
 body {
   margin: 0;
   padding: 0;
-  background-color: var(--color-cream);
-  color: var(--color-ink);
+  background-color: var(--uhc-canvas);
+  color: var(--uhc-charcoal);
   overflow-x: clip;
 }
 
@@ -221,10 +238,10 @@ body {
 /* Dotted divider matching Beyond the Program, Event Cards, Legal Pages */
 .dotted-divider {
   border: 0;
-  border-top: 2px dotted rgba(29, 23, 7, 0.28);
+  border-top: 2px dotted var(--uhc-periwinkle);
 }
 
 .dotted-divider-light {
   border: 0;
-  border-top: 2px dotted rgba(254, 250, 239, 0.3);
+  border-top: 2px dotted color-mix(in srgb, var(--uhc-canvas) 30%, transparent);
 }

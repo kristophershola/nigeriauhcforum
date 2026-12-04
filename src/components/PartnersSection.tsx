@@ -23,19 +23,19 @@ export function PartnersSection() {
   return (
     <section
       id="our-partners"
-      className="w-full bg-[#FEFAEF] pt-4 pb-8 px-4 md:px-8"
+      className="w-full bg-uhc-canvas pt-4 pb-8 px-4 md:px-8"
     >
-      <div className="max-w-[1360px] mx-auto bg-white rounded-[36px] md:rounded-[48px] px-6 md:px-14 py-16 md:py-24">
+      <div className="max-w-[1360px] mx-auto bg-uhc-white rounded-[36px] md:rounded-[48px] px-6 md:px-14 py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto">
           {/* Header Row */}
           <div className="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-16">
-            <EyebrowTag label="OUR PARTNERS" variant="orange" />
+            <EyebrowTag label="OUR PARTNERS" variant="amber" />
             <motion.h2
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_ONCE}
               transition={SPRING_SNAPPY}
-              className="type-h2 text-[#1D1707] editorial-indent max-w-[540px]"
+              className="type-h2 text-uhc-charcoal editorial-indent max-w-[540px]"
             >
               Trusted By Organizations That Invest In Women.
             </motion.h2>

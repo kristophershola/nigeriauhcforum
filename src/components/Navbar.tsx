@@ -44,14 +44,14 @@ export function Navbar() {
     <header className="fixed top-0 left-0 right-0 z-50 flex justify-center pointer-events-none px-4">
       <div
         ref={navRef}
-        className="pointer-events-auto w-full max-w-[396px] bg-[#F4EEDC] text-[#760533] shadow-[0_2px_16px_rgba(29,23,7,0.08)]"
+        className="pointer-events-auto w-full max-w-[396px] bg-uhc-canvas text-uhc-deep-indigo shadow-[0_2px_16px_color-mix(in_srgb,var(--uhc-charcoal)_10%,transparent)]"
       >
         {/* Top bar */}
         <div className="h-[58px] px-5 flex items-center justify-between">
           <Link
             href="/"
             aria-label="Feminist home"
-            className="block h-[24px] w-[116px] text-[#760533] [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
+            className="block h-[24px] w-[116px] text-uhc-deep-indigo [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
             dangerouslySetInnerHTML={{ __html: SVG_SHAPES.headerLogo }}
           />
           <button
@@ -66,10 +66,10 @@ export function Navbar() {
               transition={SPRING_SNAPPY}
               className="grid grid-cols-2 gap-[3px]"
             >
-              <span className="w-[7px] h-[7px] bg-[#760533] block" />
-              <span className="w-[7px] h-[7px] bg-[#760533] block" />
-              <span className="w-[7px] h-[7px] bg-[#760533] block" />
-              <span className="w-[7px] h-[7px] bg-[#760533] block" />
+              <span className="w-[7px] h-[7px] bg-uhc-deep-indigo block" />
+              <span className="w-[7px] h-[7px] bg-uhc-deep-indigo block" />
+              <span className="w-[7px] h-[7px] bg-uhc-deep-indigo block" />
+              <span className="w-[7px] h-[7px] bg-uhc-deep-indigo block" />
             </motion.div>
           </button>
         </div>
@@ -82,7 +82,7 @@ export function Navbar() {
               animate={{ height: "auto", opacity: 1 }}
               exit={{ height: 0, opacity: 0 }}
               transition={SPRING_SNAPPY}
-              className="overflow-hidden border-t border-[#760533]/15"
+              className="overflow-hidden border-t border-uhc-deep-indigo/15"
               aria-label="Primary navigation"
             >
               <ul className="px-5 py-4 flex flex-col gap-3">
@@ -99,8 +99,8 @@ export function Navbar() {
                         href={item.href}
                         className={`block py-1.5 type-h4 text-[24px] transition-colors ${
                           isActive
-                            ? "text-[#FF852F]"
-                            : "text-[#760533] hover:text-[#FF852F]"
+                            ? "text-uhc-teal"
+                            : "text-uhc-deep-indigo hover:text-uhc-teal"
                         }`}
                       >
                         {item.label}

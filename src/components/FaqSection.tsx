@@ -32,17 +32,17 @@ export function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="w-full bg-[#760533] text-[#FEFAEF] py-24 md:py-32 px-6 md:px-10">
+    <section className="w-full bg-uhc-deep-indigo text-uhc-canvas py-24 md:py-32 px-6 md:px-10">
       <div className="max-w-[1280px] mx-auto">
         {/* Header Row */}
         <div className="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-14">
-          <EyebrowTag label="FAQ'S" variant="orange" />
+          <EyebrowTag label="FAQ'S" variant="amber" />
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={VIEWPORT_ONCE}
             transition={SPRING_SNAPPY}
-            className="type-h2 text-[#FFB497] editorial-indent max-w-[520px]"
+            className="type-h2 text-uhc-sky-wash editorial-indent max-w-[520px]"
           >
             Things you might be wondering.
           </motion.h2>
@@ -59,7 +59,7 @@ export function FaqSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={VIEWPORT_ONCE}
                 transition={{ ...SPRING_SNAPPY, delay: idx * 0.06 }}
-                className="bg-[#FEFAEF] text-[#1D1707] overflow-hidden"
+                className="bg-uhc-canvas text-uhc-charcoal overflow-hidden"
               >
                 <button
                   type="button"
@@ -67,13 +67,13 @@ export function FaqSection() {
                   aria-expanded={isOpen}
                   className="w-full px-6 md:px-8 py-6 flex items-center justify-between gap-6 text-left cursor-pointer"
                 >
-                  <span className="type-recoleta-quote-sm text-[18px] md:text-[20px] text-[#1D1707]">
+                  <span className="type-recoleta-quote-sm text-[18px] md:text-[20px] text-uhc-charcoal">
                     {item.q}
                   </span>
                   <motion.span
                     animate={{ rotate: isOpen ? 45 : 0 }}
                     transition={SPRING_ACCORDION}
-                    className="w-6 h-6 shrink-0 flex items-center justify-center text-[#760533] text-[24px] leading-none font-light"
+                    className="w-6 h-6 shrink-0 flex items-center justify-center text-uhc-deep-indigo text-[24px] leading-none font-light"
                     aria-hidden="true"
                   >
                     +
@@ -90,7 +90,7 @@ export function FaqSection() {
                       className="overflow-hidden"
                     >
                       <div className="px-6 md:px-8 pb-6 pt-0">
-                        <p className="type-h5 text-[16px] md:text-[18px] text-[#3D3D3D] max-w-[780px] leading-[1.45]">
+                        <p className="type-h5 text-[16px] md:text-[18px] text-uhc-slate max-w-[780px] leading-[1.45]">
                           {item.a}
                         </p>
                       </div>

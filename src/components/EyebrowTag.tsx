@@ -6,19 +6,20 @@ import { SPRING_BOUNCY, VIEWPORT_ONCE } from "@/lib/motion";
 
 interface EyebrowTagProps {
   label: string;
-  variant?: "orange" | "pink";
+  variant?: "amber" | "mint";
   className?: string;
   animate?: boolean;
 }
 
 export function EyebrowTag({
   label,
-  variant = "orange",
+  variant = "amber",
   className = "",
   animate = true,
 }: EyebrowTagProps) {
-  const bg = variant === "pink" ? "#FFA5C8" : "#FF852F";
-  const text = "#1D1707";
+  const bg = variant === "mint" ? "var(--uhc-mint)" : "var(--uhc-amber)";
+  const text =
+    variant === "mint" ? "var(--uhc-deep-teal)" : "var(--uhc-charcoal)";
 
   const content = (
     <div className={`inline-flex flex-col items-start ${className}`}>
