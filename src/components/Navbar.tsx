@@ -4,7 +4,7 @@ import React, { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
-import { SVG_SHAPES } from "@/lib/shapes";
+import { NigeriaUhcLogo } from "@/components/NigeriaUhcLogo";
 import { SPRING_SNAPPY } from "@/lib/motion";
 
 const NAV_LINKS = [
@@ -50,10 +50,11 @@ export function Navbar() {
         <div className="h-[58px] px-5 flex items-center justify-between">
           <Link
             href="/"
-            aria-label="Feminist home"
-            className="block h-[24px] w-[116px] text-uhc-deep-indigo [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
-            dangerouslySetInnerHTML={{ __html: SVG_SHAPES.headerLogo }}
-          />
+            aria-label="Nigeria UHC Forum home"
+            className="block py-1"
+          >
+            <NigeriaUhcLogo variant="light" className="h-[40px] w-auto" />
+          </Link>
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}

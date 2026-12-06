@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { SVG_SHAPES } from "@/lib/shapes";
+import { NigeriaUhcLogo } from "@/components/NigeriaUhcLogo";
 import { ProgramTicker } from "@/components/ProgramTicker";
 
 export function Footer() {
@@ -15,10 +15,11 @@ export function Footer() {
           <div className="flex flex-col items-start gap-6">
             <Link
               href="/"
-              aria-label="Feminist home"
-              className="block w-[220px] h-[43px] text-uhc-buttercream [&_svg]:w-full [&_svg]:h-full [&_path]:fill-current"
-              dangerouslySetInnerHTML={{ __html: SVG_SHAPES.footerLogo }}
-            />
+              aria-label="Nigeria UHC Forum home"
+              className="block"
+            >
+              <NigeriaUhcLogo variant="dark" className="w-[180px] h-auto" />
+            </Link>
             <div className="relative inline-flex items-center">
               <select
                 aria-label="Select language"
