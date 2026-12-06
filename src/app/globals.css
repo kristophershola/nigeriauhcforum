@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "./fonts.css";
 
 :root {
   /* Nigeria UHC Forum — Centralised 16-Colour Palette */
@@ -30,15 +29,17 @@
   --uhc-canvas: #F6F8FA;
   --uhc-white: #FFFFFF;
 
-  /* Exact font stacks */
-  --font-recoleta-medium: "Recoleta Medium", Georgia, serif;
-  --font-recoleta-semibold: "Recoleta SemiBold", Georgia, serif;
-  --font-recoleta-regular: "Recoleta Regular", Georgia, serif;
-  --font-mona: "Mona Sans", "Mona Sans Variable", system-ui, -apple-system, sans-serif;
-  --font-mona-var: "Mona Sans Variable", "Mona Sans", system-ui, -apple-system, sans-serif;
+  /* Unified Avenir font stack (native Avenir / Avenir Next + webfont fallback) */
+  --font-avenir: "Avenir", "Avenir Next", var(--font-avenir-fallback), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-recoleta-medium: var(--font-avenir);
+  --font-recoleta-semibold: var(--font-avenir);
+  --font-recoleta-regular: var(--font-avenir);
+  --font-mona: var(--font-avenir);
+  --font-mona-var: var(--font-avenir);
 }
 
 @theme inline {
+  --font-sans: var(--font-avenir);
   --color-uhc-cobalt: var(--uhc-cobalt);
   --color-uhc-cerulean: var(--uhc-cerulean);
   --color-uhc-teal: var(--uhc-teal);
